@@ -35,9 +35,9 @@
 
 ## 🌿 What is Prakriti?
 
-**Prakriti** *(Sanskrit: प्रकृति — "nature")* is a personal carbon accounting platform built for urban Indian households. Inspired by the zero-based budgeting philosophy of YNAB, it turns your weekly carbon footprint into a manageable, visual budget — complete with AI-powered receipt scanning, a virtual endangered-species companion, and real Indian emission factors sourced from CPCB, ARAI, and BEE.
+I built **Prakriti** *(Sanskrit for “nature”, प्रकृति)* around a budgeting idea I liked in YNAB. Instead of rupees, you split a weekly carbon budget across everyday expenses. You can scan a receipt to log it, and the estimates use Indian data from CPCB, ARAI and BEE.
 
-> *"You can't manage what you can't measure — but Prakriti makes measuring beautiful."*
+> *“What does another hour of AC cost me in this week’s carbon budget?”*
 
 ---
 
@@ -48,13 +48,13 @@
 <td width="50%">
 
 ### 📬 Zero-Based Carbon Envelopes
-Drag-adjust four budget envelopes — **Transport, Food, Energy, Lifestyle** — with real-world Indian equivalency text so you know exactly what a reduction means in your daily life (hours of AC, Swiggy orders, scooter rides).
+Drag the sliders for **Transport, Food, Energy and Lifestyle** to divide up your week. The app translates the numbers into hours of AC, Swiggy orders or scooter rides.
 
 </td>
 <td width="50%">
 
 ### 📸 Gemini AI OCR Scanner
-Snap a photo of any Indian utility bill (Tata Power, MSEB, BESCOM), petrol receipt, or Swiggy/Zomato order. Gemini Vision extracts the numbers and deducts the carbon footprint automatically.
+Take a photo of a utility bill (Tata Power, MSEB or BESCOM), petrol receipt or Swiggy/Zomato order. Gemini Vision reads the figures and the app subtracts the estimated emissions from your budget.
 
 </td>
 </tr>
@@ -62,13 +62,13 @@ Snap a photo of any Indian utility bill (Tata Power, MSEB, BESCOM), petrol recei
 <td width="50%">
 
 ### 🐒 Western Ghats Companion
-Nurture a baby *Lion-Tailed Macaque* in a misty Shola forest parallax landscape. Earn **Pebbles** by staying under budget and send your companion on wilderness adventures.
+There’s a baby *lion-tailed macaque* in the Shola forest scene. Stay under budget to earn **Pebbles** and send it on adventures.
 
 </td>
 <td width="50%">
 
 ### 📊 Regional Benchmarks
-See your footprint stacked against **urban Indian, national, global averages**, and the Paris Agreement **1.5°C goal** — in real time, every week.
+Compare your week with **urban Indian, national and global averages** and the Paris Agreement’s **1.5°C goal**.
 
 </td>
 </tr>
@@ -76,13 +76,13 @@ See your footprint stacked against **urban Indian, national, global averages**, 
 <td width="50%">
 
 ### 🍂 Seasonal Intention Banners
-Actionable, season-aware prompts — **Wedding Mode, Diwali Multipliers, AC-Sharing Summer** — that translate carbon data into implementation intentions you can actually act on.
+The suggestions change with the season. **Wedding Mode, Diwali Multipliers and AC-Sharing Summer** cover weeks when your usual routine changes.
 
 </td>
 <td width="50%">
 
 ### 🔒 Security & Accessibility
-**WCAG 2.1 AA** compliant — focus rings, skip links, screen-reader tables. **CSP nonces** on every request for XSS protection. Built to last.
+I used **WCAG 2.1 AA** as a guide for focus rings, skip links and screen-reader tables. Each request gets a fresh **CSP nonce** to help prevent XSS.
 
 </td>
 </tr>
@@ -189,7 +189,7 @@ Prakriti/
 
 ## 📐 Emission Methodology
 
-Prakriti uses rigorous, India-specific emission factors — **not global averages**.
+I used emission factors for India **in place of global averages**.
 
 | Source | Factor | Authority |
 |--------|--------|-----------|
@@ -243,7 +243,7 @@ Licensed under the **Apache License 2.0** — see [LICENSE](LICENSE) for details
 
 <div align="center">
 
-**Built with 🌿 for a greener India**
+**Made in India 🌿**
 
 [prakriti-carbon.vercel.app](https://prakriti-carbon.vercel.app) · [Report a Bug](https://github.com/akshayjadhav237237-cmd/Prakriti/issues) · [Request a Feature](https://github.com/akshayjadhav237237-cmd/Prakriti/issues)
 
